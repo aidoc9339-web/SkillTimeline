@@ -1,0 +1,7 @@
+[
+  {
+    "path": ["toleranceMs"],
+    "before": 35,
+    "after": 80
+  }
+]

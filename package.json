@@ -1,0 +1,15 @@
+{
+  "name": "skilltimeline",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "skilltimeline": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

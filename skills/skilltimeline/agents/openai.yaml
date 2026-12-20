@@ -1,0 +1,4 @@
+interface:
+  display_name: "SkillTimeline"
+  short_description: "Check VFX, animation and sound timing against game hits"
+  default_prompt: "Use $skilltimeline to align animation, vfx, sound and damage cues against hit markers."

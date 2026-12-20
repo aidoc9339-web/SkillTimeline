@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "fps": 60,
+  "durationMs": 1500,
+  "toleranceMs": 35,
+  "cues": [
+    {
+      "group": "burst",
+      "track": "animation",
+      "ms": 280,
+      "offsetMs": -40
+    },
+    {
+      "group": "burst",
+      "track": "hit",
+      "ms": 400,
+      "offsetMs": 0
+    },
+    {
+      "group": "burst",
+      "track": "vfx",
+      "ms": 410,
+      "offsetMs": 0
+    },
+    {
+      "group": "burst",
+      "track": "audio",
+      "ms": 525,
+      "offsetMs": 0
+    },
+    {
+      "group": "echo",
+      "track": "animation",
+      "ms": 870,
+      "offsetMs": -40
+    },
+    {
+      "group": "echo",
+      "track": "hit",
+      "ms": 900,
+      "offsetMs": 0
+    },
+    {
+      "group": "echo",
+      "track": "audio",
+      "ms": 895,
+      "offsetMs": 0
+    },
+    {
+      "group": "echo",
+      "track": "vfx",
+      "ms": 945,
+      "offsetMs": 0
+    }
+  ]
+}
